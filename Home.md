@@ -17,6 +17,6 @@ Orlanda Ponce de Leon Landa
 Zachary Robbins
 Pengyu Yin
 
-### Sprints### 
+### Sprints
 Preliminary Sprint Schedule
-Friday before Milestones are due
+Every 2 Weeks around 7pm
