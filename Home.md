@@ -1,13 +1,13 @@
 Welcome to the sales-app wiki!
 
-### Members and Roles### 
-# Product Owner# 
+### Members and Roles
+# Product Owner
 Michael Sillanpaa
 
-# Scrum Master# 
+# Scrum Master 
 Josh Van de Walle
 
-# Team Member# 
+# Team Member
 Front End
 Taylor Rosby
 Austin Harvey
