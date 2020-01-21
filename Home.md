@@ -7,14 +7,11 @@ Welcome to the sales-app wiki!
 Michael Sillanpaa
 
 # Scrum Master 
-Josh Van de Walle
+Taylor Rosby
 
 # Team Members
-Front End
-Taylor Rosby
+Josh Van de Walle
 Austin Harvey
-
-Back End
 Orlanda Ponce de Leon Landa
 Zachary Robbins
 Pengyu Yin
