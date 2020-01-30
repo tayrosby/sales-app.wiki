@@ -18,4 +18,5 @@ Pengyu Yin
 
 ### Sprints
 Preliminary Sprint Schedule
-Every 2 Weeks around 7pm
+Sprints will match the class milestones.
+Stand ins will be twice a week during class.
