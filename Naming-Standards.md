@@ -7,9 +7,11 @@
 * ‘_’ for spaces
 ### Java Controllers
 * [module name]Controller
-### Java Models - Uppercase
+### Java Models
+* Pascal Case
 * Properties - Camel Case
-### Java Services 
+### Java Services
+* Pascal Case 
 * [Model]BusinessInterface 
 * [Model]BusinessService
 ### Java Data Services
